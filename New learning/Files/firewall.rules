@@ -1,0 +1,5 @@
+#Blocked incoming ports
+DENY <21>
+DENY <22>
+DENY <23>
+DENY <3389>

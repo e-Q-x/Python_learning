@@ -1,0 +1,7 @@
+# Список сотрудников отдела
+admin
+# old_intern
+dmitry
+
+security_bot
+

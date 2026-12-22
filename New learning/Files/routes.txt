@@ -1,0 +1,3 @@
+/api/health - Проверка статуса
+/api/login - Авторизация
+/api/logout - Выход
