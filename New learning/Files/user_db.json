@@ -1,0 +1,26 @@
+{
+    "maria": {
+        "role": "analyst",
+        "is_blocked": true,
+        "permissions": [
+            "read",
+            "export_logs"
+        ]
+    },
+    "admin": {
+        "role": "superadmin",
+        "is_blocked": false,
+        "permissions": [
+            "read",
+            "write",
+            "delete_db"
+        ]
+    },
+    "scanner_bot": {
+        "role": "service",
+        "is_blocked": false,
+        "permissions": [
+            "read_logs"
+        ]
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "service_name": "Сервис авторизации",
+    "port": 8080,
+    "ssl_enabled": false,
+    "max_login_attempts": 5,
+    "allowed_origins": [
+        "https://app.company.local",
+        "*"
+    ],
+    "backup_server": null
+}
